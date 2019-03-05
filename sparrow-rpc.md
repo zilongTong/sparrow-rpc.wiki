@@ -5,3 +5,18 @@
 
 ## 技术栈 ##
    Springboot-Netty-Protostuff-ZooKeeper
+
+
+protocol：传输协议
+
+proxy：client代理，服务引用方调用方法通过代理发送远程消息
+
+codec：协议编解码压缩等
+
+transport：协议传输
+
+registry：注册中心，服务注册服务发现
+
+cluster：负载均衡，服务容错策略
+
+其他：服务降级，服务隔离，服务治理
